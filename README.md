@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Ramchandra
 
-### 🚀 Java Full Stack Developer | Spring Boot | React | REST APIs | Problem Solver
+### 🚀 Software Engineer | Java Full Stack Developer | Spring Boot | Spring Security | React.js | PostgreSQL | REST APIs | Docker | Apache Kafka | Open to SDE Opportunities & Java Developer Roles
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Ramchandra-18&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
@@ -22,7 +22,7 @@
 
 🎓 B.Tech in Computer Science & Engineering (VTU)
 
-💼 Java Full Stack Developer
+💼 Software Engineer | Java Full Stack Developer 
 
 🌱 Currently building scalable enterprise applications using Spring Boot, React, Docker, and Apache Kafka.
 
